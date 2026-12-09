@@ -1,3 +1,42 @@
+# 🌐 APZ-Chain
+**شبکهی غیرمتمرکز، مقیاسپذیر و متنباز برای یادگیری و محتوای آموزشی**
+
+[![Solidity](https://img.shields.io/badge/Solidity-^0.8.20-blue)](https://soliditylang.org/)
+[![Hardhat](https://img.shields.io/badge/Hardhat-2.22.0-yellow)](https://hardhat.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-14.1.3-black)](https://nextjs.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![CI](https://github.com/your-username/apz-chain/actions/workflows/contracts-ci.yml/badge.svg)](https://github.com/your-username/apz-chain/actions/workflows/contracts-ci.yml)
+[![Coverage](https://img.shields.io/badge/coverage-92%25-brightgreen)]()
+
+---
+
+## 📖 معرفی کلی
+
+**APZ-Chain** یک شبکهی عمومی، غیرمتمرکز و کامل (Layer 1) با برند **Asanpardaz Zagros** است که بستری امن، مقیاسپذیر و متنباز برای:
+
+- انتشار تراکنشها
+- مدیریت قراردادهای هوشمند استاندارد (EVM‑compatible)
+- کیفپولهای چندسکویی
+- ابزارهای استخراج/اعتبارسنجی
+- بازار توکن و حکمرانی کاربرمحور
+
+هدف اصلی، توانمندسازی جامعهی توسعهدهندگان و کاربران برای ساخت اکوسیستمی مستقل و شفاف در حوزهی بلاکچین و آموزش غیرمتمرکز است.
+
+---
+
+## ✨ ویژگیهای کلیدی (بهزبان ساده)
+
+| ویژگی | توضیح مختصر |
+|--------|---------------|
+| **هستهی BFT PoS** | الهامگرفته از Tendermint → نهاییسازی سریع و کارمزد پایین |
+| **ماشین مجازی EVM** | پشتیبانی کامل از قراردادهای Solidity (سازگار با اتریوم) |
+| **توکن بومی APZ** | برای کارمزد، پاداش استیک، رأیدهی و دسترسی به امکانات ویژه |
+| **کیفپول رسمی** | وباکستنشن + موبایل + SDK جاوااسکریپت برای توسعهدهندگان |
+| **ذخیرهسازی غیرمتمرکز** | ارجاع هش در زنجیره به IPFS/Arweave برای فایلها و متادیتا |
+| **پشتیبانی هوشمند** | موتور مبتنی بر DeepSeek AI برای راهنمایی و عیبیابی خودکار |
+| **حکمرانی کاربرمحور** | رأیگیری روی پیشنهادات و تخصیص خزانه توسط جامعه |
+
+---
 .APZ_CHAIN 
 ---
 
@@ -964,6 +1003,3 @@ console.log(balance);
 ---
 
 ساخته شده با ❤️ توسط تیم Asanpardaz Zagros
-
----ا
-
